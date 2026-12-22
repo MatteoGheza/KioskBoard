@@ -1,10 +1,10 @@
 {
-  "name": "kioskboard",
+  "name": "@matteogheza/kioskboard",
   "main": "dist/kioskboard-aio-2.4.0.min.js",
   "types": "index.d.ts",
   "version": "2.4.0",
-  "description": "A pure JavaScript library for using virtual keyboards.",
-  "homepage": "https://github.com/furcan/KioskBoard",
+  "description": "A pure JavaScript library for using virtual keyboards (fork of furcan/KioskBoard maintained for Sagrest).",
+  "homepage": "https://github.com/MatteoGheza/KioskBoard#readme",
   "files": [
     "index.d.ts",
     "build",
@@ -21,16 +21,20 @@
   ],
   "repository": {
     "type": "git",
-    "url": "https://github.com/furcan/KioskBoard.git"
+    "url": "git+https://github.com/MatteoGheza/KioskBoard.git"
   },
   "bugs": {
-    "url": "https://github.com/furcan/KioskBoard/issues"
+    "url": "https://github.com/MatteoGheza/KioskBoard/issues"
   },
   "author": "Furkan (https://github.com/furcan)",
   "contributors": [
-    "Furkan (https://github.com/furcan)"
+    "Furkan (https://github.com/furcan)",
+    "Matteo Gheza (https://github.com/MatteoGheza)"
   ],
   "license": "MIT",
+  "publishConfig": {
+    "access": "public"
+  },
   "devDependencies": {
     "babel-minify": "^0.5.1",
     "clean-css": "^5.1.5",
